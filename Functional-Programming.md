@@ -6,6 +6,7 @@
 * In my opinion it leads to cleaner and clearer code
 * It tends to eliminate many of the failure modes in object oriented programming
     * Implicit nulls are no more in many functional languages
+* [Goofy Video on Functional Programming][Goofy Video on Functional Programming]
 
 ## Hallmarks of Functional Programming ##
 1. Immutability
@@ -25,4 +26,7 @@
 * Clojure
 * Elixir
 
+
+
 [Haskell]: https://www.haskell.org/
+[Goofy Video on Functional Programming]: https://cleancoders.com/episode/clean-code-episode-0/show?autoplay=true
