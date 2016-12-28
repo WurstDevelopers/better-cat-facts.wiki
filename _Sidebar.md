@@ -3,7 +3,7 @@
         * [Filtering Requests][fiddlerFiltering Requests]
         * [Using Fiddler to Make Requests][Using Fiddler to Make Requests] 
     * Visual Studio
-        * Creating Console App
+        * Checking Code Quality Metrics
 * Programming Techniques
     * TDD
         * Red, Green, Refactor
