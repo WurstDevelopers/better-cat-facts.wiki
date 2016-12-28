@@ -1,6 +1,7 @@
 Tools
 * [Fiddler][fiddler]
-    * [Filtering Requests][fiddlerfilterrequest]
+    * [Filtering Requests][fiddlerFiltering Requests]
+    * [Using Fiddler to Make Requests][Using Fiddler to Make Requests]
 
 
 
@@ -9,5 +10,6 @@ Tools
 
 
 
-[fiddlerfilterrequest]: https://github.com/WurstDevelopers/better-cat-facts/wiki/Filtering-Requests-in-Fiddler
+[fiddlerFiltering Requests]: https://github.com/WurstDevelopers/better-cat-facts/wiki/Filtering-Requests-in-Fiddler
 [fiddler]:http://www.telerik.com/fiddler
+[Using Fiddler to Make Requests]: http://www.google.com
