@@ -11,6 +11,7 @@
 ## Hallmarks of Functional Programming ##
 1. Immutability
     * Recursion 
+    * Leads to easy parallelization 
 2. First Class Functions
     * You can pass functions around easily!
 3. Pure Functions - Lacking Side Effects
