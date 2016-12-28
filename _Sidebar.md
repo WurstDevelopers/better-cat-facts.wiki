@@ -12,4 +12,4 @@ Tools
 
 [fiddlerFiltering Requests]: https://github.com/WurstDevelopers/better-cat-facts/wiki/Filtering-Requests-in-Fiddler
 [fiddler]:http://www.telerik.com/fiddler
-[Using Fiddler to Make Requests]: http://www.google.com
+[Using Fiddler to Make Requests]: https://github.com/WurstDevelopers/better-cat-facts/wiki/Using-Fiddler-to-Make-Requests
