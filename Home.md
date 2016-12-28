@@ -1,1 +1,1 @@
-Welcome to the better-cat-facts wiki!
+Hi. This is where we will keep information about stuff. Fun eh? 
