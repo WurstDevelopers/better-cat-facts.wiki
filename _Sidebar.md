@@ -1,7 +1,23 @@
-Tools
-* [Fiddler][fiddler]
-    * [Filtering Requests][fiddlerFiltering Requests]
-    * [Using Fiddler to Make Requests][Using Fiddler to Make Requests]
+* Tools
+    * [Fiddler][fiddler]
+        * [Filtering Requests][fiddlerFiltering Requests]
+        * [Using Fiddler to Make Requests][Using Fiddler to Make Requests] 
+    * Visual Studio
+        * Creating Console App
+* Programming Techniques
+    * TDD
+        * Red, Green, Refactor
+        * Wrappers
+        * Mocking
+* Programming Concepts
+    * SOLID Principles
+        * Single Responsibility Principle
+    * Architecture
+    * Functional Programming
+    
+
+
+
 
 
 
