@@ -13,7 +13,7 @@
     * SOLID Principles
         * Single Responsibility Principle
     * Architecture
-    * Functional Programming
+    * [Functional Programming][Functional Programming]
     
 
 
@@ -29,3 +29,4 @@
 [fiddlerFiltering Requests]: https://github.com/WurstDevelopers/better-cat-facts/wiki/Filtering-Requests-in-Fiddler
 [fiddler]:http://www.telerik.com/fiddler
 [Using Fiddler to Make Requests]: https://github.com/WurstDevelopers/better-cat-facts/wiki/Using-Fiddler-to-Make-Requests
+[Functional Programming]:https://github.com/WurstDevelopers/better-cat-facts/wiki/Functional-Programming
