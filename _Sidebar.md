@@ -24,7 +24,7 @@
 
 
 
-
+[Guid]:https://github.com/WurstDevelopers/better-cat-facts/wiki/Guid
 
 
 
