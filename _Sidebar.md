@@ -4,6 +4,8 @@
         * [Using Fiddler to Make Requests][Using Fiddler to Make Requests] 
     * Visual Studio
         * Checking Code Quality Metrics
+    * Misc programming things
+        * [Guid][Guid]
 * Programming Techniques
     * TDD
         * Red, Green, Refactor
